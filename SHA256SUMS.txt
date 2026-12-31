@@ -1,3 +1,4 @@
+a64acf98b789b21d41192e427c8c9ce22973cae4c63833366a83857d38e50248  GunmanContracts-KoreanPatch-v.2.0.0.zip
 377f938a1736dd220a2cad965201a989b5c4bc8454f1e6e3320a76a2dbcbafec  GunmanContracts-KoreanPatch-v.1.1.0.zip
 bd627f6aa08c7a2ca6e24212b8ce07433acd3cb9b1a0b7603d16860c8b059301  GunmanContracts-KoreanPatch-v.1.0.2.zip
 64c79d8b23a932c9c129b2337c395ef8c0aaed1e5ff814a3487bd8349ba579a3  GunmanContracts-KoreanPatch-v.1.0.1.zip
